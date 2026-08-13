@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HH GOA 2026 — Forge Your Builder Identity</title>
+  <meta name="description" content="Forge your official Hacker House Goa 2026 Builder Card. Personalized builder pass with custom class, technical stack, unique ID, and QR verification.">
+  <meta name="theme-color" content="#F8F2DF">
+
+  <!-- OpenGraph Meta -->
+  <meta property="og:title" content="HH GOA 2026 — Forge Your Builder Identity">
+  <meta property="og:description" content="Create your official Hacker House Goa 2026 Builder Pass. #FrameInGoa #HHGoa2026">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts: Space Grotesk & Share Tech Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="index.css">
+  
+  <!-- Client-side HEIC image converter -->
+  <script src="https://cdn.jsdelivr.net/npm/heic2any@0.0.4/dist/heic2any.min.js" defer></script>
+</head>
+<body class="light-theme">
+
+  <div class="app-shell">
+    <!-- Top Header Navigation -->
+    <header>
+      <div class="brand" id="brand-logo" role="button" tabindex="0" aria-label="Hacker House Goa homepage">
+        <span class="brand-icon">🌴</span> HACKER HOUSE <span class="highlight-goa">GOA 2026</span>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#step-landing" class="nav-link" id="nav-home">HOME</a>
+        <a href="#step-customizer" class="nav-link" id="nav-create">CREATE</a>
+        <a href="#step-result" class="nav-link" id="nav-card">MY CARD</a>
+        <a href="#section-about" class="nav-link" id="nav-about">ABOUT</a>
+      </nav>
+
+      <button type="button" class="btn-nav-cta" id="header-create-cta">
+        FORGE BUILDER CARD
+      </button>
+    </header>
+
+    <!-- Main Container -->
+    <main>
+      
+      <!-- 1. LANDING HERO STEP -->
+      <section id="step-landing" class="step-panel active">
+        <div class="hero-split-grid">
+          
+          <!-- Hero Left Column: Editorial Poster Typography -->
+          <div class="hero-text-col">
+            <div class="hero-tag-pill">
+              <span class="dot"></span> OFFICIAL BUILDER PASS GENERATOR
+            </div>
+            
+            <h1 class="poster-title">
+              <span class="block">HACKER</span>
+              <span class="block">HOUSE</span>
+              <span class="block highlight-goa-devanagari">गोवा 2026</span>
+            </h1>
+
+            <p class="hero-tagline">
+              Forge your Builder Identity.
+            </p>
+            <p class="hero-description">
+              Create your personalized Hacker House Goa 2026 Builder Card. Custom builder class, stack details, unique ID, and QR verification.
+            </p>
+            
+            <div class="hero-actions">
+              <button class="btn-hero-primary" id="landing-cta" type="button">
+                <span>FORGE MY BUILDER CARD</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+              
+              <button class="btn-hero-secondary" id="btn-explore" type="button">
+                <span>SEE AN EXAMPLE</span>
+              </button>
+            </div>
+
+            <div class="hero-event-info">
+              <span class="event-date">28–31 OCTOBER 2026</span> · <span class="event-loc">GOA, INDIA</span>
+            </div>
+          </div>
+
+          <!-- Hero Right Column: 3D Tilted Pass Preview -->
+          <div class="hero-visual-col">
+            <div class="floating-pass-stage" id="hero-pass-stage">
+              <!-- Decorative background Goa elements -->
+              <div class="decor-sun"></div>
+              <div class="decor-palm palm-left">🌴</div>
+              <div class="decor-palm palm-right">🌴</div>
+              <div class="decor-wave">🌊</div>
+              
+              <!-- 3D Tilted Card Element -->
+              <div class="hero-card-3d-wrapper" id="hero-3d-card">
+                <div class="hero-card-inner">
+                  <div class="card-hero-header">
+                    <span class="card-hero-title">HACKER HOUSE GOA</span>
+                    <span class="card-hero-year">2026</span>
+                  </div>
+                  <div class="card-hero-photo-box">
+                    <div class="mock-photo"></div>
+                    <span class="card-hero-badge">GENESIS BUILDER</span>
+                  </div>
+                  <div class="card-hero-details">
+                    <div class="mock-name">SIDDHARTH SHARMA</div>
+                    <div class="mock-role">FULL STACK DEVELOPER</div>
+                    <div class="mock-id">ID: HHG-26-8492</div>
+                  </div>
+                  <div class="card-hero-footer">
+                    <span class="mock-qr"></span>
+                    <span class="mock-hashtag">#FrameInGoa</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 2. CUSTOMIZER STEP -->
+      <section id="step-customizer" class="step-panel">
+        <div class="customizer-layout">
+          
+          <!-- Left Column: Live Card Canvas Preview & Framing Adjustments -->
+          <div class="preview-column">
+            <div class="preview-container">
+              <div class="canvas-stage 3d-tilt-stage" id="tilt-canvas-stage">
+                <div class="canvas-wrapper bracket-markers" id="preview-wrapper">
+                  <canvas id="composition-canvas"></canvas>
+                  
+                  <!-- Processing / Forging Overlay Spinner -->
+                  <div class="composing-overlay" id="spinner-overlay" aria-live="polite">
+                    <div class="spinner-ring"></div>
+                    <div class="composing-text" id="spinner-text">INITIALIZING BUILDER ID...</div>
+                    <div class="composing-subtext">COMPOSING GOA GRAPHICS</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="canvas-status">
+                <span class="live-status-pill"><span class="pulse-dot"></span> LIVE PREVIEW</span>
+                <span id="canvas-dim">1080 × 1350 PX (4:5)</span>
+              </div>
+            </div>
+
+            <!-- Framing Adjustments (Zoom & Y-Offset) -->
+            <div class="adjustments-panel">
+              <div class="adjustments-header">
+                <span>PHOTO POSITION ADJUSTMENT</span>
+                <button type="button" class="btn-reset-adjust" id="btn-reset-adjust">Reset Position</button>
+              </div>
+              <div class="adjustments-grid">
+                <div class="adjustment-item">
+                  <label for="slider-zoom">Zoom <span id="val-zoom">1.0x</span></label>
+                  <input type="range" id="slider-zoom" min="1.0" max="2.2" step="0.05" value="1.0">
+                </div>
+                <div class="adjustment-item">
+                  <label for="slider-offset-y">Vertical Offset <span id="val-offset-y">0px</span></label>
+                  <input type="range" id="slider-offset-y" min="-250" max="250" step="5" value="0">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Form Controls & Customizers -->
+          <form class="controls-form" id="generator-form" onsubmit="return false;">
+            
+            <!-- 1. Card Visual Theme Selector -->
+            <div class="controls-group">
+              <div class="controls-label">1. CARD VISUAL STYLE</div>
+              <div class="theme-selector-grid">
+                <button type="button" class="theme-card selected" id="theme-heritage" data-theme="heritage">
+                  <span class="theme-swatch swatch-heritage"></span>
+                  <div>
+                    <div class="theme-title">Style 01 — Goa Heritage</div>
+                    <div class="theme-desc">Cream paper, deep green & sun yellow vintage poster style</div>
+                  </div>
+                </button>
+
+                <button type="button" class="theme-card" id="theme-coastal" data-theme="coastal">
+                  <span class="theme-swatch swatch-coastal"></span>
+                  <div>
+                    <div class="theme-title">Style 02 — Coastal Builder</div>
+                    <div class="theme-desc">Off-white, ocean wave grid & hot pink accents</div>
+                  </div>
+                </button>
+
+                <button type="button" class="theme-card" id="theme-terminal" data-theme="terminal">
+                  <span class="theme-swatch swatch-terminal"></span>
+                  <div>
+                    <div class="theme-title">Style 03 — Terminal Goa</div>
+                    <div class="theme-desc">Developer code grid & structured tech layout</div>
+                  </div>
+                </button>
+              </div>
+            </div>
+
+            <!-- 2. Aspect Ratio Selector -->
+            <div class="controls-group">
+              <div class="controls-label">2. CARD FORMAT</div>
+              <div class="format-selector-grid">
+                <button type="button" class="format-pill selected" id="format-45" data-format="4:5">
+                  <span>📱 Social Portrait (4:5)</span>
+                </button>
+                <button type="button" class="format-pill" id="format-916" data-format="9:16">
+                  <span>✨ Story (9:16)</span>
+                </button>
+                <button type="button" class="format-pill" id="format-11" data-format="1:1">
+                  <span>⚡ Square PFP (1:1)</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- 3. Photo Upload Area -->
+            <div class="controls-group">
+              <div class="controls-label">
+                <span>3. BUILDER PHOTO</span>
+                <span id="photo-status" class="status-badge">DEMO PHOTO</span>
+              </div>
+              
+              <div class="dropzone" id="upload-dropzone" tabindex="0" role="button" aria-label="Upload photo dropzone">
+                <input type="file" id="image-upload" accept="image/png, image/jpeg, image/jpg, image/heic, image/heif" aria-label="Choose photo file">
+                <div class="dropzone-icon">📷</div>
+                <div class="dropzone-text" id="dropzone-title">Drag & drop photo or browse</div>
+                <div class="dropzone-subtext" id="dropzone-filename">JPG, PNG, HEIC up to 10MB</div>
+              </div>
+            </div>
+
+            <!-- 4. Identity Details Form -->
+            <div class="controls-group">
+              <label class="controls-label" for="input-name">Name <span class="req-star">*</span></label>
+              <input type="text" id="input-name" class="input-text" placeholder="e.g. Siddharth Sharma" maxlength="28" autocomplete="off">
+            </div>
+
+            <div class="controls-group">
+              <label class="controls-label" for="select-role">Stack / Role</label>
+              <div class="input-row">
+                <select id="select-role" class="select-input" aria-label="Select stack or role">
+                  <option value="Full Stack Developer">Full Stack Developer</option>
+                  <option value="Frontend Developer">Frontend Developer</option>
+                  <option value="Backend Developer">Backend Developer</option>
+                  <option value="AI Engineer">AI Engineer</option>
+                  <option value="Designer">Designer</option>
+                  <option value="Robotics Engineer">Robotics Engineer</option>
+                  <option value="DevOps / Cloud">DevOps / Cloud</option>
+                  <option value="Security Engineer">Security Engineer</option>
+                  <option value="Web3 Developer">Web3 Developer</option>
+                  <option value="Other">Other (Custom)</option>
+                </select>
+                <input type="text" id="input-role-custom" class="input-text hidden" placeholder="Type custom role..." maxlength="25" autocomplete="off">
+              </div>
+            </div>
+
+            <!-- Builder Class Selector -->
+            <div class="controls-group">
+              <label class="controls-label" for="select-class">Builder Class</label>
+              <select id="select-class" class="select-input" aria-label="Select Builder Class">
+                <option value="GENESIS BUILDER">GENESIS BUILDER</option>
+                <option value="AI ALCHEMIST">AI ALCHEMIST</option>
+                <option value="TERMINAL WIZARD">TERMINAL WIZARD</option>
+                <option value="WAVEFORM WIZARD">WAVEFORM WIZARD</option>
+                <option value="CREATIVE CODER">CREATIVE CODER</option>
+                <option value="FULL-STACK BUILDER">FULL-STACK BUILDER</option>
+                <option value="SYSTEMS ARCHITECT">SYSTEMS ARCHITECT</option>
+                <option value="API ALCHEMIST">API ALCHEMIST</option>
+                <option value="PIXEL ARCHITECT">PIXEL ARCHITECT</option>
+                <option value="INFRA ARCHITECT">INFRA ARCHITECT</option>
+                <option value="SHIELD BREAKER">SHIELD BREAKER</option>
+                <option value="CHAIN COMPILER">CHAIN COMPILER</option>
+              </select>
+            </div>
+
+            <div class="controls-group">
+              <label class="controls-label" for="input-skills">Key Skills & Tech Stack</label>
+              <input type="text" id="input-skills" class="input-text" placeholder="e.g. React · Node.js · Canvas · Web3" maxlength="40" autocomplete="off">
+            </div>
+
+            <div class="controls-group">
+              <div class="controls-label">
+                <span>Fun Field (Optional)</span>
+                <select id="select-fun-field" class="fun-field-select" aria-label="Select fun field type">
+                  <option value="Superpower">Superpower</option>
+                  <option value="Building">Building</option>
+                  <option value="Obsession">Obsession</option>
+                  <option value="Fun Fact">Fun Fact</option>
+                </select>
+              </div>
+              <input type="text" id="input-fun-value" class="input-text" placeholder="e.g. Production in one deploy ⚡" maxlength="42" autocomplete="off">
+            </div>
+
+            <!-- Error Notification Box -->
+            <div class="error-box" id="error-message" role="alert"></div>
+
+            <!-- Submit Action -->
+            <button type="submit" class="btn-forge-action mt-2" id="btn-generate">
+              <span>FORGE MY BUILDER CARD</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </button>
+          </form>
+
+        </div>
+      </section>
+
+      <!-- 3. RESULT STEP -->
+      <section id="step-result" class="step-panel">
+        <div class="result-layout text-center">
+          <div class="celebration-sparkles">✨ 🌴 ⚡</div>
+          <div class="result-meta">BUILDER VERIFIED // HACKER HOUSE GOA 2026</div>
+          <h2 class="result-title">YOUR BUILDER ID IS FORGED</h2>
+          <p class="result-subtitle">
+            Download your graphic and share it on X to declare your presence at Hacker House Goa 2026.
+          </p>
+
+          <div class="result-image-container bracket-markers" id="result-wrapper">
+            <img id="result-image" alt="Generated Hacker House Goa 2026 builder identity card">
+          </div>
+
+          <div class="result-actions-grid">
+            <a href="#" id="btn-download" class="btn-hero-primary" download="hh-goa-2026-builder-card.png">
+              <span>DOWNLOAD CARD</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            </a>
+
+            <button id="btn-share" class="btn-share-x" type="button">
+              <span>SHARE TO X</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </button>
+            
+            <button id="btn-copy-text" class="btn-hero-secondary" type="button">
+              <span>COPY SHARE TEXT</span>
+            </button>
+            
+            <button id="btn-reset" class="btn-tech-reset" type="button">
+              <span>CREATE ANOTHER</span>
+            </button>
+          </div>
+
+          <!-- "READY TO SHARE?" Mock Social Post Block -->
+          <div class="social-preview-box mt-2">
+            <div class="social-preview-header">READY TO SHARE?</div>
+            <div class="social-post-content" id="social-post-text">
+              Just forged my Hacker House Goa 2026 Builder Identity 🌴💻<br><br>
+              Builder Class: GENESIS BUILDER<br>
+              Stack: Full Stack Developer<br><br>
+              #FrameInGoa #HHGoa2026 #HackerHouseGoa
+            </div>
+          </div>
+
+          <!-- Toast notification -->
+          <div id="toast-message" class="toast-message">Copied share caption to clipboard! 📋</div>
+        </div>
+      </section>
+
+      <!-- 4. ABOUT SECTION ("WHAT IS THIS?") -->
+      <section id="section-about" class="about-section">
+        <div class="about-header text-center">
+          <div class="hero-tag-pill">WHAT IS THIS?</div>
+          <h2 class="about-title">HACKER HOUSE GOA 2026 BUILDER PASS</h2>
+          <p class="about-desc">
+            Your Hacker House Goa 2026 Builder Identity is your digital badge for the builder journey. Forge your pass, share your stack, and connect with fellow hackers.
+          </p>
+        </div>
+
+        <div class="about-cards-grid">
+          <div class="about-card">
+            <div class="about-card-icon">⚡</div>
+            <h3>BUILD</h3>
+            <p>HACK ON AI, WEB3, SYSTEMS, AND CREATIVE CODE IN GOA.</p>
+          </div>
+
+          <div class="about-card">
+            <div class="about-card-icon">🚀</div>
+            <h3>SHIP</h3>
+            <p>TURN IDEAS INTO PRODUCTION DEPLOYS IN 4 DAYS.</p>
+          </div>
+
+          <div class="about-card">
+            <div class="about-card-icon">🧠</div>
+            <h3>LEARN</h3>
+            <p>WORKSHOPS, KEYNOTES, AND PAIR-PROGRAMMING SESSIONS.</p>
+          </div>
+
+          <div class="about-card">
+            <div class="about-card-icon">🌴</div>
+            <h3>CONNECT</h3>
+            <p>JOIN 500+ WORLD-CLASS BUILDERS ON THE GOA COAST.</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      28–31 OCTOBER 2026 · GOA, INDIA · #FRAMEINGOA · HACKER HOUSE GOA 2026
+    </footer>
+  </div>
+
+  <!-- Application Logic Scripts -->
+  <script src="demo-data.js"></script>
+  <script src="builder-title.js"></script>
+  <script src="renderer.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
